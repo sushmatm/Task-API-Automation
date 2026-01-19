@@ -1,0 +1,4 @@
+com\agentic\task\tests\GetTasksSmokeTest.class
+com\agentic\task\tests\CreateTaskTest.class
+com\agentic\task\AppTest.class
+com\agentic\task\tests\SwaggerSmokeTestGenerator.class
